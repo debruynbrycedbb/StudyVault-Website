@@ -132,132 +132,132 @@
   {
     "course": "web-analytics",
     "note": "wa-w1-session-notes",
-    "q": "Which analytics level answers “What should we do?”",
+    "q": "What is the main shift that AI brings to web analytics?",
     "options": [
-      "Descriptive",
-      "Predictive",
-      "Prescriptive",
-      "Diagnostic"
-    ],
-    "answer": 2,
-    "explain": "Descriptive: what happened. Predictive: what will happen. Prescriptive: the system recommends the action."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w1-session-notes",
-    "q": "What is the main risk of an AI-prepared audit or analysis?",
-    "options": [
-      "It is only as good as the sources it was given, so it can be confidently wrong",
-      "It always takes longer than an analyst doing the same work by hand",
-      "It can only describe the past and never recommend an action",
-      "It refuses to answer when the data has any gaps in it"
+      "Analytics moves from describing what happened to predicting what will happen and recommending, or even executing, the next action.",
+      "AI only makes the same monthly reports faster, without changing what analytics can do.",
+      "AI removes the need for analysts, because the system now explains every result on its own.",
+      "AI replaces web analytics tools with social media dashboards."
     ],
     "answer": 0,
-    "explain": "AI analyses only what it is given: always check the source."
+    "explain": "Descriptive → predictive → prescriptive; the analyst interprets, adds context and supervises the AI."
   },
   {
     "course": "web-analytics",
     "note": "wa-w1-session-notes",
-    "q": "Which of these is something AI-powered analytics adds?",
+    "q": "What are the three levels of analytics?",
     "options": [
-      "Automation, deeper analysis like predicted churn, and explaining what drives results",
-      "Exact data with no need for cookies or consent",
-      "A replacement for the analyst's interpretation and context",
-      "Guaranteed causes for every change in the metrics"
+      "Descriptive (what happened?), predictive (what will happen?) and prescriptive (what should we do?).",
+      "Basic, advanced and expert, depending on the tool used.",
+      "Traffic, engagement and conversion.",
+      "Manual, automatic and AI-generated reports."
     ],
     "answer": 0,
-    "explain": "Automates (alerts, checks, reports), goes deeper (micro-segments, predictions), explains (beyond correlation)."
+    "explain": "Prescriptive analytics recommends the action."
   },
   {
     "course": "web-analytics",
     "note": "wa-w1-session-notes",
-    "q": "What does GEO stand for?",
+    "q": "What is the analyst's main value when AI can recommend and execute actions?",
     "options": [
-      "Geographic engagement optimisation",
-      "Generative engine optimisation",
-      "Global e-commerce operations",
-      "Growth experiment orchestration"
-    ],
-    "answer": 1,
-    "explain": "Publishing content so generative engines (like ChatGPT) surface your brand — e.g. Euromon PLV listed first by Oct 2026."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w1-session-notes",
-    "q": "Countdown timers, \"personal\" offers and inflated discounts used to pressure users are called…",
-    "options": [
-      "Dark patterns",
-      "Micro-conversions",
-      "Dynamic pricing",
-      "Prescriptive analytics"
+      "Interpreting results, adding business context and supervising the AI, keeping a human in the loop.",
+      "Collecting data by hand, because AI cannot access analytics tools.",
+      "Writing every report manually so AI is not needed.",
+      "None: once AI acts on its own, human oversight is no longer necessary."
     ],
     "answer": 0,
-    "explain": "The same personalisation that helps users can be turned against them."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w1-session-notes",
-    "q": "If every company can use the same AI, where does the competitive edge come from?",
+    "q": "What is GEO?",
     "options": [
-      "Your own data, and how much you learn from it",
-      "Using the newest AI model before competitors do",
-      "Spending more than competitors on the same tools",
-      "Keeping technology as a support function"
+      "Generative Engine Optimisation: making a brand visible and cited in the answers of AI assistants like ChatGPT, Gemini or Perplexity.",
+      "Geographic Optimisation: targeting ads by the user's location.",
+      "A Google tool that measures the speed of a website.",
+      "A paid advertising format inside AI chatbots."
     ],
     "answer": 0,
-    "explain": "Technology is a strategic asset; your data makes you hard to copy."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w1-session-notes",
-    "q": "Which guardrail responds to the risk of bias in AI models?",
+    "q": "What does AI-powered analytics add to traditional analytics?",
     "options": [
-      "Regular audits and diverse data",
-      "Privacy by design",
-      "A human in the loop",
-      "Asking for user consent"
+      "It automates (alerts, data checks, reports), goes deeper (micro-segments, predicted churn and customer value) and helps explain what drives results.",
+      "It guarantees exact data, with no need for cookies or consent.",
+      "It only produces nicer charts from the same data.",
+      "It replaces the need to check the sources of an analysis."
     ],
     "answer": 0,
-    "explain": "Bias → audits and diverse data; privacy → privacy by design; transparency (black box) → human in the loop."
+    "explain": "It is only as good as what it has read: always check the source."
   },
   {
     "course": "web-analytics",
     "note": "wa-w1-session-notes",
-    "q": "Which guardrail responds to the black-box problem?",
+    "q": "Why can an AI-prepared audit be wrong while sounding confident?",
     "options": [
-      "Regular audits",
-      "Privacy by design",
-      "A human in the loop",
-      "Diverse data"
-    ],
-    "answer": 2,
-    "explain": "Bias → audits and diverse data. Privacy → privacy by design. Transparency → a human in the loop."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w1-session-notes",
-    "q": "Personalisation needs data, and GDPR demands consent. Which guardrail responds to this privacy risk?",
-    "options": [
-      "Privacy by design",
-      "A human in the loop",
-      "Regular audits and diverse data",
-      "Conversational analytics"
+      "AI analyses only what it is given: incomplete or outdated sources produce confident but wrong conclusions.",
+      "AI audits are always wrong, so they should never be used.",
+      "AI deliberately invents data to make reports look complete.",
+      "AI cannot read website data at all."
     ],
     "answer": 0,
-    "explain": "The three guardrails: bias → regular audits and diverse data; privacy → privacy by design; transparency (black box) → a human in the loop."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w1-session-notes",
-    "q": "Showing different images, headlines and offers to each visitor belongs to which family of AI use cases?",
+    "q": "Where does a company's competitive advantage come from when everyone can use the same AI?",
     "options": [
-      "Personalisation",
-      "Productivity",
-      "Visibility",
-      "Creativity & UX"
+      "From its own data, and how much it learns from it, which makes it hard to copy.",
+      "From using the newest AI model before competitors.",
+      "From spending more on the same tools as competitors.",
+      "From treating technology as a support function rather than a strategic asset."
     ],
     "answer": 0,
-    "explain": "Productivity = automated A/B tests and flows; visibility = programmatic ads, AI SEO; creativity & UX = generative design."
+    "explain": ""
+  },
+  {
+    "course": "web-analytics",
+    "note": "wa-w1-session-notes",
+    "q": "Which are the four families of AI use cases in marketing and web analytics?",
+    "options": [
+      "Productivity, personalisation, visibility, and creativity and UX.",
+      "Acquisition, activation, retention and referral.",
+      "Descriptive, predictive, prescriptive and generative.",
+      "Search, social, email and display."
+    ],
+    "answer": 0,
+    "explain": "e.g. automated A/B tests; personalised offers; programmatic ads and AI SEO; generative design."
+  },
+  {
+    "course": "web-analytics",
+    "note": "wa-w1-session-notes",
+    "q": "What are dark patterns?",
+    "options": [
+      "Design tactics that pressure or mislead users, such as fake countdowns, \"personal\" offers and inflated discounts.",
+      "Dark-mode designs that reduce eye strain.",
+      "Hidden analytics tags that collect data without cookies.",
+      "Patterns in data that only AI can detect."
+    ],
+    "answer": 0,
+    "explain": "Personalisation that helps users can be turned against them."
+  },
+  {
+    "course": "web-analytics",
+    "note": "wa-w1-session-notes",
+    "q": "Which are the three strategic guardrails for using AI, and their responses?",
+    "options": [
+      "Bias → audits and diverse data; privacy → privacy by design; transparency → a human in the loop.",
+      "Cost → cheaper tools; speed → faster servers; scale → more data.",
+      "Bias → more data; privacy → no data; transparency → open-source models.",
+      "Legal → lawyers; technical → engineers; ethical → managers."
+    ],
+    "answer": 0,
+    "explain": ""
   },
   {
     "course": "digital-marketing-tools",
@@ -573,68 +573,68 @@
   },
   {
     "course": "web-analytics",
-    "note": "wa-w2-pre-reading",
-    "q": "Which metric is described as the ultimate baseline UX metric?",
+    "note": "wa-w1-session-notes",
+    "q": "What is conversational analytics?",
     "options": [
-      "Net Promoter Score",
-      "Task success rate",
-      "Time on task",
-      "Bounce rate"
-    ],
-    "answer": 1,
-    "explain": "TSR: the % of users who complete a defined task, e.g. a checkout."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w2-pre-reading",
-    "q": "A System Usability Scale score of 82 is…",
-    "options": [
-      "Below average",
-      "Average",
-      "World class",
-      "Not possible — SUS runs 1–7"
-    ],
-    "answer": 2,
-    "explain": "Above 68 is average; above 80 is world class."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w2-pre-reading",
-    "q": "Why is NPS called a lagging indicator of UX quality compared to CES?",
-    "options": [
-      "It measures long-term loyalty rather than the ease of a specific interaction",
-      "It is collected less often by law",
-      "It only applies to B2B",
-      "It has a 1–7 scale"
+      "Asking your data questions in plain language, for example \"Why did conversions drop last Tuesday?\".",
+      "Analysing the conversations users have in a website chat.",
+      "Measuring how many comments a social media post gets.",
+      "A report that only shows chatbot traffic."
     ],
     "answer": 0,
-    "explain": "CES asks how easy today’s interaction was; NPS measures likelihood to recommend over time."
+    "explain": "Other trends: privacy-first analytics and connected martech."
+  },
+  {
+    "course": "web-analytics",
+    "note": "wa-w1-session-notes",
+    "q": "Why are AI systems not neutral?",
+    "options": [
+      "They reflect, and can amplify, the bias in the data they learn from.",
+      "They are programmed to favour their creators' products.",
+      "They randomly change their answers each time.",
+      "They only use data from one country."
+    ],
+    "answer": 0,
+    "explain": "The question is not whether we can use these technologies, but whether we should."
   },
   {
     "course": "web-analytics",
     "note": "wa-w2-pre-reading",
-    "q": "Which is an attitudinal (user feedback) metric rather than a behavioural one?",
+    "q": "What is the task success rate?",
     "options": [
-      "User error rate",
-      "Drop-off rate",
-      "Customer Effort Score",
-      "Time on task"
+      "The baseline UX metric: the percentage of users who successfully complete a given task.",
+      "The percentage of tasks the design team finishes on time.",
+      "The number of pages a user visits per session.",
+      "The share of users who give a positive review."
     ],
-    "answer": 2,
-    "explain": "Behavioural metrics are tracked automatically; attitudinal ones come from user feedback."
+    "answer": 0,
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w2-pre-reading",
-    "q": "In the CUPID score, what does the “P” stand for?",
+    "q": "What is the difference between behavioural and attitudinal UX metrics?",
     "options": [
-      "Performance",
-      "Pricing",
-      "Personalisation",
-      "Privacy"
+      "Behavioural metrics are tracked automatically from what users do; attitudinal metrics come from what users say in feedback.",
+      "Behavioural metrics come from surveys; attitudinal ones from tracking.",
+      "Both measure exactly the same thing with different names.",
+      "Attitudinal metrics only apply to mobile apps."
     ],
-    "answer": 2,
-    "explain": "Convenience, Understanding, Personalisation, Intimacy, Data."
+    "answer": 0,
+    "explain": "e.g. task success (behavioural) vs SUS, CES, NPS (attitudinal)."
+  },
+  {
+    "course": "web-analytics",
+    "note": "wa-w2-pre-reading",
+    "q": "Why is NPS a lagging indicator of UX compared with CES?",
+    "options": [
+      "NPS measures long-term loyalty, while CES measures the ease of one specific interaction.",
+      "NPS is collected later in the day than CES.",
+      "NPS only measures website speed.",
+      "CES is calculated from NPS results."
+    ],
+    "answer": 0,
+    "explain": ""
   },
   {
     "course": "masters-thesis",
@@ -1796,454 +1796,298 @@
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "In web basics, what is the role of CSS?",
+    "q": "What is a website?",
     "options": [
-      "The style: colours, sizes, fonts and layout",
-      "The structure: headings, paragraphs and links",
-      "The behaviour: interaction in the browser",
-      "The storage: saving the site's data"
+      "A set of one or more web pages published under a common domain name and served from a web server.",
+      "Any document that can be opened in a browser, even without a server.",
+      "A single page built only with HTML.",
+      "An application that must be downloaded from an app store."
     ],
     "answer": 0,
-    "explain": "HTML = skeleton, CSS = style, JavaScript = the brain (behaviour)."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which language is \"the skeleton\" of a website?",
+    "q": "What are the roles of HTML, CSS and JavaScript?",
     "options": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "SQL"
+      "HTML is the skeleton (structure and content), CSS the style (how it looks) and JavaScript the brain (behaviour and interaction).",
+      "HTML stores the data, CSS runs the server and JavaScript defines the domain.",
+      "All three do the same thing and are interchangeable.",
+      "HTML is for mobile, CSS for desktop and JavaScript for tablets."
     ],
     "answer": 0,
-    "explain": "HTML defines structure and content with tags."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "What happens after the browser sends an HTTP(S) request?",
+    "q": "How does a website work?",
     "options": [
-      "The server answers with files the browser then draws",
-      "The browser builds the page from its own cache only",
-      "The domain registrar sends the page to the user",
-      "The database draws the page on the screen"
+      "You type a URL, the browser sends a request over HTTP(S), the server answers with files (HTML, CSS, JS, images) and the browser draws the page.",
+      "The browser stores every website in advance and shows it when you type the URL.",
+      "The domain registrar sends the page directly to your screen.",
+      "Search engines build the page for you each time you visit."
     ],
     "answer": 0,
-    "explain": "URL → request over HTTP(S) → server returns HTML, CSS, JS, images, fonts → browser renders."
+    "explain": "The W3C defines the technical standards websites are built on."
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which body defines the technical standards websites are built on?",
+    "q": "What does a modern website use besides HTML, CSS and JavaScript?",
     "options": [
-      "W3C",
-      "ICANN",
-      "Red.es",
-      "Google"
+      "Frameworks (React, Next.js), a backend server (Node.js, Python, Java, PHP) and a database (PostgreSQL, MySQL).",
+      "Nothing: modern websites still use only HTML, CSS and JavaScript.",
+      "Only a CMS, which replaces all code.",
+      "A mobile app that the website opens."
     ],
     "answer": 0,
-    "explain": "ICANN and Red.es are about domain names, not web standards."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Besides HTML, CSS and JS, a modern site usually also has…",
+    "q": "How do you choose the right type of website?",
     "options": [
-      "A framework, a backend server and a database",
-      "A second domain, a CDN and a mobile app",
-      "A CMS, a builder and a template",
-      "A sitemap, robots.txt and a canonical tag"
+      "Depending on what the project needs (goal, strategy and resources) and the experience it wants to offer.",
+      "Always choose an e-commerce site, because it is the most complete.",
+      "Choose the cheapest type, regardless of the goal.",
+      "Choose the type your competitors use."
     ],
     "answer": 0,
-    "explain": "e.g. React/Next.js, Node.js or Python on the server, PostgreSQL or MySQL."
+    "explain": "e.g. landing page = conversion; blog = content and rankings; corporate = branding."
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which type of website is the most SEO-friendly according to the class table?",
+    "q": "How has AI changed the investment needed for a corporate website?",
     "options": [
-      "Blog or magazine",
-      "Web app / PWA",
-      "Platform / SaaS",
-      "Portal or intranet"
+      "From about €12,000 and four months with specialists to a builder subscription plus a few hundred euros, in days to months.",
+      "AI has made websites more expensive, because AI tools cost more than people.",
+      "Nothing has changed: specialists are still needed for every task at the same cost.",
+      "Websites are now free, with no costs at all."
     ],
     "answer": 0,
-    "explain": "Blogs aim at content and rankings (very high). Web apps, SaaS and intranets score low."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "A landing page's main goal is…",
+    "q": "Who are the players in the website ecosystem?",
     "options": [
-      "Immediate conversion",
-      "Branding and corporate presence",
-      "Content and rankings",
-      "Private access to internal tools"
+      "The client, end users, external suppliers, the agency or digital partner, the community and social media, and regulators.",
+      "Only the web developer and the client.",
+      "Only the hosting company and the domain registrar.",
+      "Only the marketing team."
     ],
     "answer": 0,
-    "explain": "Corporate site = branding; blog = rankings; intranet = internal tools."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Compared with the traditional model, building a corporate site with a builder + AI mainly changes…",
+    "q": "What does the frontend developer do, compared with the backend developer?",
     "options": [
-      "Cost and time: from ≈ €12,000 and 4 months to a subscription plus a few hundred euros",
-      "Quality: AI-built sites always outrank traditionally built sites in search",
-      "Ownership: the AI provider keeps the rights to the website it generates",
-      "Nothing: each specialist role is still needed and paid as before"
+      "The frontend developer builds the visible part users interact with; the backend developer handles server logic, databases and API integrations.",
+      "The frontend developer manages servers; the backend developer designs the interface.",
+      "Both do exactly the same work.",
+      "The frontend developer only writes SEO content."
     ],
     "answer": 0,
-    "explain": "Each role (copy, translation, design, development, QA) is replaced or helped by tools."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which role turns the visual design into HTML and CSS and makes it responsive?",
+    "q": "What is the key idea of a web strategy?",
     "options": [
-      "Web designer / layout developer",
-      "UI/UX designer, who owns usability and navigation",
-      "Backend developer, who owns the server logic",
-      "DevOps engineer, who owns cloud deployment"
+      "There is no one-size-fits-all strategy, only one that fits the business model, defined by its purpose, goals, audience and content.",
+      "Every business should follow the same proven web strategy.",
+      "Strategy is decided after the website is built.",
+      "A web strategy only concerns the design of the site."
     ],
     "answer": 0,
-    "explain": "UI/UX defines structure and usability; the layout developer builds it."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Who handles server logic, databases and APIs?",
+    "q": "What is usability?",
     "options": [
-      "The backend developer",
-      "The frontend developer",
-      "The UI/UX designer",
-      "The QA tester"
+      "How easy a product is to use; a good structure reduces frustration and increases conversions.",
+      "How fast a website loads.",
+      "How many users visit a website.",
+      "How well a website ranks on Google."
     ],
     "answer": 0,
-    "explain": "Processes the user never sees, like authentication or data processing."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which role tests for bugs and usability problems before launch?",
+    "q": "What are wireframes?",
     "options": [
-      "QA / tester",
-      "Business analyst",
-      "Database administrator",
-      "SEO consultant"
+      "Sketches of the basic structure of each page before the visual design: a low-fidelity design.",
+      "The final, fully designed version of each page.",
+      "The XML file that lists all the pages of a website.",
+      "The code that connects a site to its database."
     ],
     "answer": 0,
-    "explain": "QA checks the product meets quality standards."
+    "explain": "The navigation tree/sitemap comes first and matters a lot for SEO."
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "What is the main idea of the \"strategy\" section?",
+    "q": "Which are keys to good web design?",
     "options": [
-      "There's no one-size-fits-all strategy, only one that fits the business model",
-      "Every business needs an online store to compete on the web",
-      "Strategy should be decided after the website has been built",
-      "The cheapest platform is always the right choice for a business"
+      "Clarity, visual hierarchy, consistency, simple navigation, speed, responsive design, accessibility, feedback, readable content and user testing.",
+      "Using as many colours, fonts and animations as possible.",
+      "Hiding the navigation menu to keep the design clean.",
+      "Designing for desktop only, since most users browse on computers."
     ],
     "answer": 0,
-    "explain": "Start from purpose, goals, audience and content."
+    "explain": "Two typefaces at most; spacing in multiples of 8; main CTA visible without scrolling; mobile-first."
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which four questions define a web strategy in class?",
+    "q": "What are the main methods to develop a website?",
     "options": [
-      "Purpose, website goals, target audience and content",
-      "Budget, platform, domain and hosting",
-      "Design, development, QA and deploy",
-      "Traffic, clicks, conversions and revenue"
+      "Code (by hand or frameworks), CMS (WordPress, Drupal), visual builders (Webflow, Wix) and AI-first builders (text, Figma or image to website).",
+      "Only coding by hand is a real way to build websites.",
+      "Only AI builders are used today.",
+      "Only WordPress can be used for professional websites."
     ],
     "answer": 0,
-    "explain": "Then, as a tip, ask an AI the same questions to find missed angles."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "What does usability mean?",
-    "options": [
-      "How easy a product is to use",
-      "How fast a page loads",
-      "How many users visit a site",
-      "How well a site ranks"
-    ],
-    "answer": 0,
-    "explain": "Good structure reduces frustration and increases conversions."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "A wireframe is…",
-    "options": [
-      "A low-fidelity sketch of a page's basic structure before design",
-      "The XML file that tells search engines which pages a site has",
-      "The final, high-fidelity visual design with colours and fonts",
-      "The code that connects the website to its CMS and plugins"
-    ],
-    "answer": 0,
-    "explain": "The navigation tree/sitemap defines pages; wireframes sketch each page."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "Why does the navigation tree matter beyond usability?",
-    "options": [
-      "It matters a lot for SEO",
-      "It sets the hosting price",
-      "It replaces the wireframes",
-      "It decides the domain name"
-    ],
-    "answer": 0,
-    "explain": "Which pages exist and how they connect affects how search engines read the site."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "Which is NOT one of the professional design rules from class?",
-    "options": [
-      "Use at least four typefaces for variety",
-      "Spacing in multiples of 8 px",
-      "Main CTA visible without scrolling",
-      "F- and Z-pattern reading"
-    ],
-    "answer": 0,
-    "explain": "The rule is two typefaces at most."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "\"UX isn't guessed, it's validated\" refers to which key of good design?",
-    "options": [
-      "User testing",
-      "Visual hierarchy",
-      "Consistency",
-      "Clarity first"
-    ],
-    "answer": 0,
-    "explain": "Measure, watch and adjust."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
     "q": "What is a CMS?",
     "options": [
-      "A Content Management System like WordPress or Drupal",
-      "A code framework like React or Next.js for apps",
-      "A drag-and-drop visual builder like Wix or Framer",
-      "A hosting control panel like cPanel or Plesk"
+      "A Content Management System, like WordPress or Drupal, that builds sites from templates and plugins.",
+      "A coding language used to build websites.",
+      "A tool that measures website traffic.",
+      "A type of web hosting."
     ],
     "answer": 0,
-    "explain": "CMS = templates + plugins; builders = drag and drop; code = by hand or frameworks."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "What is the main trade-off of visual builders (Webflow, Wix)?",
+    "q": "What is the role of AI in website creation today?",
     "options": [
-      "Fast for marketing, but limited customisation",
-      "Fully custom, but slow to build",
-      "Free, but impossible to publish",
-      "Great for complex apps, but no design control"
+      "AI boosts every method and can build most of a professional site, but it is best guided by an experienced developer who understands the code.",
+      "AI website builders have completely replaced every other method.",
+      "AI is only useful for writing the website copy.",
+      "AI cannot be used to build websites yet."
     ],
     "answer": 0,
-    "explain": "Best for local businesses, simple corporate sites, portfolios and landing pages."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "What does T2W mean in AI-first building?",
+    "q": "What are the steps to publish a website?",
     "options": [
-      "Text to website",
-      "Template to website",
-      "Theme to WordPress",
-      "Test to web"
+      "Domain, hosting, deploy and measurement.",
+      "Design, print, distribute and sell.",
+      "Hosting, advertising, SEO and social media.",
+      "Only buying a domain: the website then publishes itself."
     ],
     "answer": 0,
-    "explain": "Also F2W (Figma to website) and I2W (image to website)."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which method fits complex web apps, custom portals and dashboards?",
+    "q": "What is a domain?",
     "options": [
-      "Code + AI",
-      "Visual builders + AI",
-      "AI-first only",
-      "CMS + AI"
+      "The web address users type to reach a site; you buy the right to use it for a period, usually a year, through a registrar.",
+      "The server where the website files are stored.",
+      "A permanent property that you own forever once bought.",
+      "The code that makes a website responsive."
     ],
     "answer": 0,
-    "explain": "AI-first fits micro-campaigns, A/B tests and MVPs; builders fit simple sites."
+    "explain": "Registrars act as go-betweens with ICANN or national bodies."
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which method fits content sites with an editorial workflow and several languages?",
+    "q": "What is hosting?",
     "options": [
-      "CMS + AI",
-      "Code + AI",
-      "AI-first",
-      "Visual builders + AI"
+      "The service that stores the website's files and makes them available on the internet.",
+      "The web address of the website.",
+      "The process of putting a new version online.",
+      "A tool that tracks website visits."
     ],
     "answer": 0,
-    "explain": "Blogs, news, catalogues and many-page marketing sites."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "What is the class conclusion about AI in website creation?",
-    "options": [
-      "AI can do almost everything, but it's best guided by an experienced developer",
-      "AI builders will fully replace every other method of building websites",
-      "AI adds little value to building websites beyond writing the copy",
-      "AI should only be used for testing a site, not for building it"
-    ],
-    "answer": 0,
-    "explain": "2025: AI boosts every method. 2026: 99–100% can be AI, ideally guided by someone who understands the code."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "What are the four steps of publishing a website, in order?",
-    "options": [
-      "Domain → hosting → deploy → measurement",
-      "Hosting → domain → measurement → deploy",
-      "Deploy → domain → hosting → measurement",
-      "Design → development → QA → launch"
-    ],
-    "answer": 0,
-    "explain": "Some AI builders (e.g. v0.app) do all four at once."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "What does hosting do?",
-    "options": [
-      "Stores the site's files and makes them available online",
-      "Gives the website its address, like yourbrand.com",
-      "Puts each new version of the website live online",
-      "Tracks visits, clicks and conversions on the website"
-    ],
-    "answer": 0,
-    "explain": "Domain = address; deploy = publishing; measurement = analytics."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "When you register a domain, what do you actually buy?",
-    "options": [
-      "The right to use the name for a period, usually a year",
-      "Permanent ownership of the name, with no renewal",
-      "The hosting space where the website's files are kept",
-      "An SSL certificate that turns on HTTPS for the site"
-    ],
-    "answer": 0,
-    "explain": "Forget to renew and someone else can buy it."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "Which is a good domain practice from class?",
-    "options": [
-      "Short and easy to say, without hyphens or numbers",
-      "Long and keyword-stuffed for SEO",
-      "Hyphens between every word for clarity",
-      "Special characters like ñ for local markets"
-    ],
-    "answer": 0,
-    "explain": "Under 8 characters is ideal; avoid hyphens, numbers, doubled letters and special characters."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
     "q": "What is a deploy?",
     "options": [
-      "Publishing the site (or each update) so it's available online",
-      "Buying the domain name from a registrar such as Namecheap",
-      "Sketching the first low-fidelity wireframes of each page",
-      "Setting up GA4, Search Console and Hotjar on the site"
+      "The process of publishing the website so it is available online; every update to content or code is a new deploy.",
+      "Buying a domain name.",
+      "Designing the wireframes of a website.",
+      "Creating backups of the website."
     ],
     "answer": 0,
-    "explain": "Every update to content or code is a new deploy."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "Which tool gives heatmaps and session recordings?",
+    "q": "Which tools are used to measure a website?",
     "options": [
-      "Hotjar",
-      "Google Search Console",
-      "Google Analytics 4",
-      "Google Tag Manager"
+      "Google Analytics 4 (visits, traffic sources, behaviour), Google Search Console (SEO, keywords, indexing) and Hotjar (heatmaps and recordings).",
+      "Only social media follower counts.",
+      "Only the hosting provider's server logs.",
+      "Website measurement is not possible without paid tools."
     ],
     "answer": 0,
-    "explain": "GA4 = visits and behaviour; GSC = SEO and indexing."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w3-website-creation",
-    "q": "What is a \"routine\" in website maintenance with AI?",
+    "q": "Why must websites now be designed for both people and agents?",
     "options": [
-      "A prompt with a schedule that an AI runs on its own",
-      "A weekly manual backup of the website's files",
-      "A WordPress plugin that updates other plugins",
-      "A checklist the QA team follows before launch"
+      "AI agents browse, compare and even buy on users' behalf, so the web becomes a living product for people and agents.",
+      "Because search engines will stop indexing websites.",
+      "Because people no longer visit websites.",
+      "Because agents only read the website's images."
     ],
     "answer": 0,
-    "explain": "It can research, write, check, publish or open a PR, and report."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w3-website-creation",
-    "q": "Why should a website now be designed for agents as well as people?",
-    "options": [
-      "AI agents browse, compare and even buy on users' behalf",
-      "Agents are the only visitors that count in GA4",
-      "Search engines no longer index pages",
-      "People no longer visit websites at all"
-    ],
-    "answer": 0,
-    "explain": "e.g. ChatGPT's browser and buying inside Google AI Mode."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "What does website analytics do?",
+    "q": "What is website analytics?",
     "options": [
-      "Tracks and measures relevant data on users' behaviour on the website",
-      "Designs the website's interface and its navigation flow",
-      "Ranks the website higher in search engine results",
-      "Stores the website's files and makes them available"
+      "The tracking and measurement of the relevant data on users' behaviour on a website, used to make better decisions.",
+      "A tool that designs websites automatically.",
+      "The process of ranking a website in search engines.",
+      "A report of the website's hosting costs."
     ],
     "answer": 0,
-    "explain": "It gives the information needed to decide where to invest."
+    "explain": "Kaushik: qualitative and quantitative data, plus competition, to continuously improve the online experience and achieve results."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "In Kaushik's definition, digital analytics aims to…",
+    "q": "Why do we analyse data?",
     "options": [
-      "Drive continuous improvement of the online experience to achieve results",
-      "Collect as much online data as possible, in as many tools as possible",
-      "Replace qualitative research with numbers that are easier to measure",
-      "Report traffic figures to management at the end of each month"
-    ],
-    "answer": 0,
-    "explain": "Qualitative and quantitative data, plus the competition, for online and offline results."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "What are the two advantages of analysing?",
-    "options": [
-      "Making the best decision possible and measuring how the solution improves the issue",
-      "Guaranteeing good outcomes and removing the risk from every decision",
-      "Replacing the analyst's experience and removing all personal opinions",
-      "Collecting more data than competitors and building more reports"
+      "To make the best possible decision and to measure how the chosen solution improves the issue.",
+      "To guarantee that every decision has a good outcome.",
+      "To collect as much data as possible, even if it is not used.",
+      "To replace experience and business knowledge."
     ],
     "answer": 0,
     "explain": "\"Without data, you're just another person with an opinion.\""
@@ -2251,25 +2095,25 @@
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "A good decision followed by a bad outcome is called…",
+    "q": "Does a good decision always lead to a good outcome?",
     "options": [
-      "Tough luck",
-      "Dumb luck",
-      "Failure",
-      "Success"
+      "No: decision quality and outcome quality are different; a good decision can still have a bad outcome (tough luck).",
+      "Yes: a decision based on data always produces a good result.",
+      "No: data-based decisions are usually worse than intuition.",
+      "Yes, as long as AI made the decision."
     ],
     "answer": 0,
-    "explain": "Decision quality and outcome quality are different things; bad decision + good outcome = dumb luck."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "According to class, the usual obstacle in analytics is…",
+    "q": "What is the main obstacle in analytics?",
     "options": [
-      "Processing raw data into meaningful insights",
-      "Not having enough data available to analyse",
-      "The high cost of the main analytics tools",
-      "Users refusing to accept tracking on websites"
+      "Processing raw data into meaningful insights, not the availability of data.",
+      "Not having enough data available.",
+      "The cost of analytics tools.",
+      "Users refusing to visit websites."
     ],
     "answer": 0,
     "explain": "Data → information → analytics → insights."
@@ -2277,142 +2121,77 @@
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "Why is the real impact of AI as a traffic source underestimated in GA4?",
+    "q": "What can and can't GA4 measure about AI as a traffic source?",
     "options": [
-      "AI Overviews arrive as organic and zero-click AI answers aren't seen",
-      "GA4 blocks every visit that comes from an AI assistant's links",
-      "AI visits are first counted twice and then removed from reports",
-      "GA4 has no channel at all for traffic from AI assistants"
+      "It measures visits from AI assistants in the AI Assistant channel, but not AI Overviews (counted as organic) or zero-click AI answers.",
+      "It measures all AI-driven traffic exactly.",
+      "It cannot measure any traffic from AI assistants.",
+      "It blocks all traffic coming from AI assistants."
     ],
     "answer": 0,
-    "explain": "GA4 does have an AI Assistant channel (ChatGPT, Gemini, Perplexity, Claude)."
+    "explain": "So the real impact of AI is underestimated."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "Quantitative analytics measures… and qualitative analytics measures…",
+    "q": "What is the difference between quantitative and qualitative analytics?",
     "options": [
-      "What happened / why it happened",
-      "Why it happened / what happened",
-      "Traffic / revenue",
-      "Past results / future results"
+      "Quantitative analytics measures what happened with numbers (clicks, sessions, purchases); qualitative analytics explains why it happened (surveys, usability tests).",
+      "Quantitative is more reliable, so qualitative is not needed.",
+      "Qualitative uses numbers; quantitative uses opinions.",
+      "They measure the same thing with different tools."
     ],
     "answer": 0,
-    "explain": "Numbers vs reasons."
+    "explain": "Numbers always need context (\"I sold 100 shoes\": good or bad?)."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "Which is a qualitative analytics method?",
+    "q": "What is an analytics maturity model?",
     "options": [
-      "Usability study",
-      "Session count",
-      "Click count",
-      "Purchase count"
+      "A model of how advanced a company's analytics is, depending on its needs, available data and defined processes.",
+      "A ranking of the age of a company's analytics tools.",
+      "The number of analysts on a team.",
+      "A Google certification for analysts."
     ],
     "answer": 0,
-    "explain": "Also questionnaires, focus groups, heatmaps, interviews."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "What does the \"fable of the blind men\" teach about analytics?",
+    "q": "What are the 8 steps of a website analytics plan?",
     "options": [
-      "A number needs context and the big picture to mean anything",
-      "Qualitative data is always more reliable than numbers",
-      "More data always leads to better business decisions",
-      "Only one metric really matters for each website"
+      "Business model know-how, know the business, goals, metrics and KPIs, tools, reporting, optimisation and learning.",
+      "Install GA4, add tags, create reports, send emails, repeat.",
+      "Design, develop, test, launch, advertise, sell, review, close.",
+      "Collect data, store data, delete data and buy new tools."
     ],
     "answer": 0,
-    "explain": "\"I sold 100 shoes\" — good or bad? You can't tell without context."
+    "explain": "Tools and reporting need technical knowledge; the rest business knowledge."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "Which qualitative tool should you always start with?",
+    "q": "How should goals be defined in an analytics plan?",
     "options": [
-      "Content rating",
-      "Interviews",
-      "Group events",
-      "Offline survey"
+      "Following the SMART rule, breaking business goals into website goals and measurable micro-goals.",
+      "As broadly as possible, so any result counts as success.",
+      "Only as revenue targets.",
+      "Goals are not needed if the tools are installed."
     ],
     "answer": 0,
-    "explain": "Low time and cost, thousands of people, continuous."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "What does an analytics maturity model describe?",
-    "options": [
-      "How advanced a company's analytics is, given its needs, data and processes",
-      "How old the company's analytics tools and installations are",
-      "How many analysts and data engineers a company employs",
-      "How long GA4 keeps a company's data before deleting it"
-    ],
-    "answer": 0,
-    "explain": "The plan depends on maturity and business model."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "What must exist before implementing tools and reports?",
-    "options": [
-      "An action plan: what to measure, how and why",
-      "A finished dashboard in Looker Studio",
-      "A complete GA4 and GTM installation",
-      "A list of the tools competitors use"
-    ],
-    "answer": 0,
-    "explain": "The 8-step website analytics plan."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "Which step comes first in the 8-step analytics plan?",
-    "options": [
-      "Business model know-how",
-      "Goals (SMART)",
-      "Tools (GA4, GTM)",
-      "Metrics and KPIs"
-    ],
-    "answer": 0,
-    "explain": "Business model know-how → know the business → goals → metrics and KPIs → tools → reporting → optimisation → learning."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "Which steps of the plan need technical rather than business knowledge?",
-    "options": [
-      "Tools and reporting",
-      "Goals and KPIs",
-      "Optimisation and learning",
-      "Know the business and business model"
-    ],
-    "answer": 0,
-    "explain": "The rest rely on business knowledge."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "Goals in an analytics plan should follow which rule?",
-    "options": [
-      "SMART",
-      "RACE",
-      "SWOT",
-      "PEST"
-    ],
-    "answer": 0,
-    "explain": "Then business goals are broken into website goals and measurable micro-goals."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
     "q": "What is a KPI?",
     "options": [
-      "A metric that tells us whether the website's objectives are being met",
-      "Any number that GA4 can show in its standard reports",
-      "A business goal written out as a short sentence",
-      "A tool used to collect data from the website"
+      "A Key Performance Indicator: a metric that tells us whether the website's objectives are being met.",
+      "Any number shown in Google Analytics.",
+      "A business goal written as a sentence.",
+      "A tool used to collect data."
     ],
     "answer": 0,
     "explain": "Each area needs its own KPIs according to its objectives."
@@ -2420,443 +2199,222 @@
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "What is a micro-conversion?",
+    "q": "What is the difference between a conversion and a micro-conversion?",
     "options": [
-      "An action that brings the user closer to the main conversion",
-      "A conversion worth less than a set amount, like €10",
-      "A conversion completed on a mobile device",
-      "A conversion that GA4 cannot measure directly"
+      "A conversion is a user action with a positive impact on business goals (a purchase); a micro-conversion brings the user closer to it (adding to cart, requesting a quote).",
+      "A micro-conversion is a conversion of low value.",
+      "A conversion happens on desktop and a micro-conversion on mobile.",
+      "There is no difference between them."
     ],
     "answer": 0,
-    "explain": "e.g. registering in a checkout or requesting a quote; the conversion is the purchase."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "Which is a conversion rather than a micro-conversion?",
+    "q": "What makes a good analytics report?",
     "options": [
-      "A purchase",
-      "Adding a product to the cart",
-      "Requesting an online quote",
-      "Registering during checkout"
+      "It lists the metrics, conversions and KPIs that show business evolution and drive decisions, automated where possible and built for its audience.",
+      "It includes every available metric for every team.",
+      "It is updated by hand and never automated.",
+      "It is created once and never used for action."
     ],
     "answer": 0,
-    "explain": "Conversions have a direct positive impact on company goals."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "What makes a good report?",
-    "options": [
-      "Automated as far as possible and built for its audience",
-      "As many metrics as possible, for every team",
-      "Updated by hand each day, so it's always checked",
-      "The same layout and KPIs for every audience"
-    ],
-    "answer": 0,
-    "explain": "It shows the business evolution and drives decisions."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "What is the most common mistake after reporting?",
-    "options": [
-      "Not taking action on the report's insights",
-      "Sharing the report with too many people",
-      "Including too few metrics in the report",
-      "Building the report as an automated dashboard"
-    ],
-    "answer": 0,
-    "explain": "Step 7 is optimisation: act on the decisions."
+    "explain": "Having reports and not acting on them is a common mistake."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
     "q": "How should AI be used on an analytics plan?",
     "options": [
-      "To critique your plan, while you decide which changes to accept",
-      "To write the whole plan, since it knows more KPIs than you",
-      "To replace GA4 for measuring the plan's KPIs",
-      "Not at all, because AI answers contain mistakes"
+      "As a sparring partner: ask it to critique your plan and find weak spots, then decide yourself which changes to accept.",
+      "Let AI write the whole plan, since it knows more than you.",
+      "Never use AI for analytics planning.",
+      "Use AI only to design the charts."
     ],
     "answer": 0,
-    "explain": "Ask it to find unmeasurable KPIs, goals not linked to the business, and vanity metrics."
+    "explain": "Look for unmeasurable KPIs, goals not linked to the business and vanity metrics."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "How is GEO different from SEO?",
+    "q": "How do you measure AI visibility (GEO)?",
     "options": [
-      "GEO asks whether AI assistants recommend you; SEO whether you show in Google's results",
-      "GEO is SEO for local businesses, focused on Google Maps listings",
-      "GEO measures paid ads that appear inside AI assistants' answers",
-      "They are the same discipline under a newer, AI-era name"
+      "Through mentions, citations, traffic from the AI Assistant channel in GA4 and share of voice versus competitors.",
+      "Only with the number of Google searches for the brand.",
+      "Only through paid ads inside AI tools.",
+      "It cannot be measured."
     ],
     "answer": 0,
-    "explain": "Measure with mentions, citations, AI Assistant traffic and share of voice."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "In AI visibility, \"share of voice\" means…",
+    "q": "What is Google Analytics 4 (GA4)?",
     "options": [
-      "The % of AI answers where you appear vs competitors",
-      "The number of links pointing to your site",
-      "Your share of total website traffic",
-      "How often your brand is searched on Google"
+      "A free data collection and analytics tool that measures user behaviour on websites and apps through customisable reports, based on events.",
+      "A tool to design websites.",
+      "A paid tool only for large companies.",
+      "A tool that only measures social media."
     ],
     "answer": 0,
-    "explain": "Mentions = brand appears; citations = they link to you."
+    "explain": "Main characteristics: event-based, depends on cookies, cross-device and cross-platform."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "What are the three main characteristics of GA4?",
+    "q": "What is an event in GA4?",
     "options": [
-      "Based on events, depends on cookies, cross-device and cross-platform",
-      "Based on sessions, cookie-free, desktop only",
-      "Paid licence, server-side, single device",
-      "Based on pageviews, fingerprinting, web only"
+      "A unique action that occurs at a specific time and is associated with a user, such as a page view or add to cart.",
+      "A marketing campaign scheduled in the calendar.",
+      "A group of users with similar behaviour.",
+      "A report that GA4 sends by email."
     ],
     "answer": 0,
-    "explain": "GA4 measures interactions as events."
+    "explain": "Types: automatically collected, recommended, custom."
   },
   {
     "course": "web-analytics",
     "note": "wa-w4-website-analytics-1",
-    "q": "Why use Google Tag Manager alongside GA4?",
+    "q": "What is a parameter in GA4?",
     "options": [
-      "Some relevant information can't be measured in GA4 directly",
-      "GA4 can't measure page views without GTM",
-      "GTM replaces the need to install GA4 at all",
-      "GTM is required to create a GA4 account"
+      "An attribute that gives extra information about an event, e.g. search_term for the view_search_results event.",
+      "A filter that removes data from reports.",
+      "A type of event created automatically.",
+      "The number of times an event happens."
     ],
     "answer": 0,
-    "explain": "Most KPIs can be measured in GA4, but not all."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "In GA4, what is an event?",
-    "options": [
-      "A unique action at a specific time, associated with a user",
-      "A visit that lasts longer than ten seconds",
-      "A report that GA4 runs on a set schedule",
-      "A group of users who share the same behaviour"
-    ],
-    "answer": 0,
-    "explain": "Page views, product clicks and add to carts are events."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "session_start and first_visit are which type of event?",
-    "options": [
-      "Automatically collected",
-      "Recommended events (predefined by Google)",
-      "Custom events (defined by you)",
-      "Key events (marked as conversions)"
-    ],
-    "answer": 0,
-    "explain": "Recommended events have a name and parameters predefined by Google; custom ones you define."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "What is the difference between an event and a parameter?",
-    "options": [
-      "The event counts how often something happens; the parameter adds detail about it",
-      "The event is used for websites, the parameter for apps only",
-      "The parameter counts actions; the event adds detail about them",
-      "They are two names for the same thing in different GA versions"
-    ],
-    "answer": 0,
-    "explain": "view_search_results counts searches; search_term says what was searched."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w4-website-analytics-1",
-    "q": "Before publishing a new GA4 event, you should…",
-    "options": [
-      "Prefer recommended events and check it in DebugView",
-      "Create a custom name for every event",
-      "Publish first and check the data next month",
-      "Ask AI to confirm it works"
-    ],
-    "answer": 0,
-    "explain": "Validate every event before it goes live."
+    "explain": "The event counts how often; the parameter answers more specific questions."
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "What is the first step of GA4 data acquisition?",
+    "q": "How does Google Analytics 4 collect data?",
     "options": [
-      "The user accepts cookies",
-      "GA4 builds a report",
-      "GTM fires a tag",
-      "The analyst writes a query"
+      "The user accepts cookies, a JavaScript layer collects the data on the website, and the data is sent to GA4 to be analysed.",
+      "GA4 reads data directly from the user's computer without cookies.",
+      "The hosting company sends the data to Google.",
+      "Users fill in a form with their data."
     ],
     "answer": 0,
-    "explain": "Accept cookies → JavaScript layer collects data → data reaches GA4 → analyse and plot."
+    "explain": "This can be done through Google Tag Manager."
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "Which statement about GA4 data is correct?",
+    "q": "Is GA4 data exact?",
     "options": [
-      "It's an approximation, not an exact count",
-      "It counts every visitor exactly",
-      "It counts people, not browsers",
-      "It works without cookies or JavaScript"
+      "No: it is an approximation, because it depends on cookies and JavaScript, rejected cookies are not counted, and it measures browsers, not people.",
+      "Yes: it counts every visitor exactly.",
+      "Yes, as long as GTM is installed.",
+      "No: it only measures paid traffic."
     ],
     "answer": 0,
-    "explain": "Rejected cookies aren't counted, and by default it measures browsers."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "By default, what does GA4 measure?",
+    "q": "What are cookies?",
     "options": [
-      "Browsers, not people",
-      "People, not browsers",
-      "Devices, not sessions",
-      "Accounts, not cookies"
+      "Pieces of text that identify unique browsers, not unique users, stored once the user accepts them.",
+      "Files that store the website's design.",
+      "Programs that protect a website from attacks.",
+      "Records of each user's personal identity."
     ],
     "answer": 0,
-    "explain": "Cookies identify unique browsers; GA4 can be configured to join a user's devices."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "What happens to traffic when a user rejects cookies?",
-    "options": [
-      "It isn't counted",
-      "It's counted twice",
-      "It's counted as organic",
-      "It's counted as direct"
-    ],
-    "answer": 0,
-    "explain": "One reason GA4 data is an approximation."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "3rd-party cookies are mainly used for…",
-    "options": [
-      "Analytics, retargeting and marketing",
-      "The website's own user experience",
-      "Storing the site's files",
-      "Securing the site with HTTPS"
-    ],
-    "answer": 0,
-    "explain": "1st-party cookies serve the user experience on the site."
+    "explain": "1st-party: user experience; 3rd-party: analytics, retargeting and marketing."
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
     "q": "What is Google Tag Manager?",
     "options": [
-      "A tag management tool to set up measurement without going through IT",
-      "A reporting tool that replaces GA4's standard reports",
-      "A hosting service that stores a website's files online",
-      "An AI assistant inside GA4 that answers questions"
+      "A tag management tool that lets marketers configure measurement without going through IT.",
+      "A tool that replaces Google Analytics.",
+      "A website builder from Google.",
+      "An AI assistant inside GA4."
     ],
     "answer": 0,
-    "explain": "It handles GA4 events, ad pixels and tools like Hotjar."
+    "explain": "Elements: accounts, containers, tags, triggers, variables, data layers."
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "Which of these is one of GTM's 6 fundamental elements?",
+    "q": "Why does every metric in GA4 need context?",
     "options": [
-      "Triggers",
-      "Dashboards",
-      "Audiences",
-      "Cohorts"
+      "A number alone means little: comparisons and date ranges show whether it is good or bad.",
+      "Because GA4 cannot display numbers without a comparison.",
+      "Because comparisons make the data exact.",
+      "It doesn't: metrics are meaningful on their own."
     ],
     "answer": 0,
-    "explain": "Accounts, containers, tags, triggers, variables, data layers."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "Why does every GA4 metric need a comparison or date range?",
+    "q": "What are attribution models?",
     "options": [
-      "A metric needs context to be understood",
-      "GA4 can't show a metric on its own",
-      "Comparisons make the data exact",
-      "Filters remove the bots"
+      "Rules that decide which touchpoints in the customer journey get credit for a conversion: last click, last click on Google paid channels or data-driven.",
+      "Models that assign a value to each website visitor.",
+      "Templates for designing ads.",
+      "Rules that decide which ads Google shows."
     ],
     "answer": 0,
-    "explain": "Compare periods or segments to know whether a number is good or bad."
+    "explain": "Data-driven splits credit by each touchpoint's measured contribution."
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "The Realtime report shows activity for the last…",
+    "q": "What is an Explore in GA4?",
     "options": [
-      "30 minutes",
-      "24 hours",
-      "7 days",
-      "5 minutes"
+      "A custom analysis with one or more tabs, each using a technique such as funnel, path, segment overlay, user explorer or cohort exploration.",
+      "A standard report that cannot be changed.",
+      "A search bar for finding reports.",
+      "A tool for exploring competitors' websites."
     ],
     "answer": 0,
-    "explain": "Realtime overview and Realtime pages."
+    "explain": "Rows and columns take dimensions; values take metrics."
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "Which GA4 report group shows where users come from?",
+    "q": "What is Analytics Advisor?",
     "options": [
-      "Acquisition",
-      "Engagement",
-      "Monetisation",
-      "Retention"
+      "A Gemini-powered assistant inside GA4 that answers questions in natural language, spots anomalies and summarises performance.",
+      "A paid consultancy service from Google.",
+      "A report listing all GA4 events.",
+      "A GTM tag that fixes tracking errors."
     ],
     "answer": 0,
-    "explain": "User acquisition and traffic acquisition."
+    "explain": ""
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "Under last-click attribution, which touchpoint gets the credit?",
+    "q": "What are GA4 insights and alerts?",
     "options": [
-      "The last one before the conversion, with 100%",
-      "The first touchpoint of the journey, with 100%",
-      "Every touchpoint in the journey, in equal parts",
-      "The last Google paid ad in the journey, with 100%"
+      "GA4 spots unusual changes automatically, and custom alerts email you when a condition you set is met.",
+      "Notifications that GA4 sends to your website visitors.",
+      "Ads that GA4 shows to users who leave.",
+      "Warnings that block suspicious traffic."
     ],
     "answer": 0,
-    "explain": "Last click on Google paid channels gives it to the last Google ad."
+    "explain": "From checking reports to letting the data warn us."
   },
   {
     "course": "web-analytics",
     "note": "wa-w5-ai-powered-analytics",
-    "q": "What does the data-driven attribution model do?",
+    "q": "How should you treat answers from AI in analytics?",
     "options": [
-      "Splits credit across touchpoints by their measured contribution",
-      "Gives all the credit to the first touchpoint in the journey",
-      "Gives all the credit to the last Google paid ad clicked",
-      "Gives exactly the same credit to every touchpoint"
+      "As a junior analyst's first draft: compare with standard reports, check dates and filters, ask how it was calculated, and remember AI finds correlations, not always causes.",
+      "As final, verified results that need no checking.",
+      "As less reliable than a guess, so never use them.",
+      "As a replacement for all standard reports."
     ],
     "answer": 0,
-    "explain": "Unlike last click, every touchpoint can get a share."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "Which Explore technique shows user journeys as a tree chart?",
-    "options": [
-      "Path exploration",
-      "Segment overlay",
-      "Cohort exploration",
-      "User explorer"
-    ],
-    "answer": 0,
-    "explain": "Segment overlay uses Venn diagrams; cohort follows groups over time."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "Which Explore technique shows how user segments relate using Venn diagrams?",
-    "options": [
-      "Segment overlay",
-      "Path exploration",
-      "Funnel exploration",
-      "Blank"
-    ],
-    "answer": 0,
-    "explain": "Funnels show the journey to a conversion."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "In an Explore, what goes in rows/columns and what goes in values?",
-    "options": [
-      "Dimensions in rows/columns, metrics in values",
-      "Metrics in rows/columns, dimensions in values",
-      "Segments in values, filters in rows",
-      "Dates in rows, users in values"
-    ],
-    "answer": 0,
-    "explain": "Configuration area on the left, visualisation area on the right."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "What is Analytics Advisor in GA4?",
-    "options": [
-      "A Gemini-powered assistant that answers questions in natural language",
-      "A paid consulting service from Google's analytics team",
-      "A report that lists every event the property collects",
-      "A GTM tag that automatically fixes tracking errors"
-    ],
-    "answer": 0,
-    "explain": "It spots anomalies and summarises performance."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "What do GA4 custom alerts do?",
-    "options": [
-      "Email you when a condition you set is met",
-      "Fix the data when a metric drops",
-      "Block traffic that looks like bots",
-      "Send ads to users who left"
-    ],
-    "answer": 0,
-    "explain": "Pick metric → condition → frequency → recipients: from checking reports to letting the data warn us."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "How should you treat an AI answer in analytics?",
-    "options": [
-      "As a junior analyst's first draft to verify",
-      "As a final, verified result",
-      "As less reliable than a guess",
-      "As a replacement for standard reports"
-    ],
-    "answer": 0,
-    "explain": "Compare with the report, check dates and filters, ask how it was calculated."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w5-ai-powered-analytics",
-    "q": "Why be careful when AI explains why a metric changed?",
-    "options": [
-      "AI finds correlations; it doesn't always explain causes",
-      "AI can't read GA4 data, so it guesses the answer",
-      "AI always picks the wrong date range by default",
-      "AI ignores the filters applied to a report on purpose"
-    ],
-    "answer": 0,
-    "explain": "Validate the answer in Reports or Explore."
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w1-session-notes",
-    "q": "Which future trend means asking your data questions in plain language?",
-    "options": [
-      "Conversational analytics",
-      "Privacy-first analytics",
-      "Connected martech",
-      "Prescriptive analytics"
-    ],
-    "answer": 0,
-    "explain": "e.g. \"Why did conversions drop last Tuesday?\""
-  },
-  {
-    "course": "web-analytics",
-    "note": "wa-w1-session-notes",
-    "q": "What is the difference between predictive and prescriptive analytics?",
-    "options": [
-      "Predictive says what will happen; prescriptive recommends what to do",
-      "Predictive recommends what to do; prescriptive says what will happen",
-      "Predictive describes the past; prescriptive describes the present",
-      "They are two names for the same level of analytics"
-    ],
-    "answer": 0,
-    "explain": "Descriptive = what happened; predictive = what will happen; prescriptive = what should we do."
+    "explain": ""
   }
 ]
