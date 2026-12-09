@@ -29,6 +29,7 @@
     trash: '<path d="M4.5 7h15M10 11v6M14 11v6M6.5 7l.8 12.2A1.5 1.5 0 0 0 8.8 20.5h6.4a1.5 1.5 0 0 0 1.5-1.3L17.5 7M9.5 7V4.5h5V7"/>',
     edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
     link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+    grade: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
     quiz: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/>',
     cards: '<rect x="3.5" y="6" width="13" height="14" rx="1.5"/><path d="M8 3.5h11a1.5 1.5 0 0 1 1.5 1.5v12"/>',
     calc: '<rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 14.5h.01M12 14.5h.01M16 14.5v3.5M8 18h4"/>',
@@ -64,7 +65,8 @@
     { route: 'home', href: '#/', label: 'Home', icon: 'home' },
     { route: 'calendar', href: '#/calendar', label: 'Calendar', icon: 'calendar' },
     { route: 'library', href: '#/library', label: 'Research library', icon: 'library' },
-    { route: 'tools', href: '#/tools', label: 'Study tools', icon: 'tools' }
+    { route: 'tools', href: '#/tools', label: 'Study tools', icon: 'tools' },
+    { route: 'grades', href: '#/grades', label: 'Grades', icon: 'grade' }
   ];
   SV.renderSidebar = function () {
     document.getElementById('sideNav').innerHTML = NAV.map((n) =>

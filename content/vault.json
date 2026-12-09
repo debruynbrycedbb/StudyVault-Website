@@ -1732,5 +1732,37 @@
       "section": "Ethics",
       "q": "Would the customer expect it? Could I explain it openly? Does it benefit them too?"
     }
+  ],
+  "grades": [
+    {
+      "deadline": "d06",
+      "grade": 8,
+      "max": 10,
+      "notes": ""
+    },
+    {
+      "deadline": "d01",
+      "grade": 8.5,
+      "max": 10,
+      "notes": ""
+    },
+    {
+      "deadline": "d02",
+      "grade": 8.5,
+      "max": 10,
+      "notes": ""
+    },
+    {
+      "deadline": "d03",
+      "grade": 8.5,
+      "max": 10,
+      "notes": ""
+    },
+    {
+      "deadline": "d04",
+      "grade": 9,
+      "max": 10,
+      "notes": ""
+    }
   ]
 }

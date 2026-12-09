@@ -2,9 +2,9 @@
 (function () {
   'use strict';
   const SV = window.SV;
-  SV.VERSION = '1.2.4';
+  SV.VERSION = '1.3.0';
 
-  const TITLES = { home: 'Home', calendar: 'Calendar', library: 'Research library', tools: 'Study tools', settings: 'Settings', search: 'Search' };
+  const TITLES = { home: 'Home', calendar: 'Calendar', library: 'Research library', tools: 'Study tools', grades: 'Grades', settings: 'Settings', search: 'Search' };
 
   function parse() {
     const h = location.hash.replace(/^#/, '') || '/';

@@ -6,7 +6,7 @@ Static site (no build step) for Bryce de Bruyn's Master in Digital Marketing and
 
 | What | Where |
 |---|---|
-| Courses, weeks, note index, file index, deadlines, research library, formulas, debate questions | `content/vault.json` |
+| Courses, weeks, note index, file index, deadlines, grades, research library, formulas, debate questions | `content/vault.json` |
 | Note text (Markdown, one file per note) | `content/notes/<course-short>-w<N>-<slug>.md` |
 | Downloadable files (PDFs etc.) | `files/<course-id>/week-<NN>-<slug>.pdf` |
 | Practice quiz / flashcard questions | `content/quiz.json` |
@@ -31,6 +31,10 @@ Course ids: `web-analytics`, `digital-marketing-advertising`, `digital-marketing
 ## Deadlines
 
 Add to `deadlines` in `content/vault.json`: `{ id, date: "YYYY-MM-DD", time: "19:00" or "19:00–19:20", course, type: "RD#"|"Exam"|"FMT"|..., title, notes }`. Use `course: "all"` for items that apply to every module course.
+
+## Grades
+
+The Grades page (`#/grades`, `js/views-grades.js`) lists every exam, RD and FMT from `deadlines`. When Bryce reports a grade, add `{ deadline: "<deadline id>", grade: 8.5, max: 10, notes: "" }` to `grades` in `content/vault.json` (for something not in `deadlines`, use `course`, `type`, `title`, `date` instead of `deadline`). Use only the grade he gives; never estimate one. The repo is public, so grades are public once pushed.
 
 ## Local vs repo data
 

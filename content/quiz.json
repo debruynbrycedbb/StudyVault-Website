@@ -148,7 +148,7 @@
     "q": "What are the three levels of analytics?",
     "options": [
       "Descriptive (what happened?), predictive (what will happen?) and prescriptive (what should we do?).",
-      "Basic, advanced and expert, depending on the tool used.",
+      "Basic, advanced and expert analytics, where each level depends on how expensive the analytics tool is and how many reports it can produce for the team.",
       "Traffic, engagement and conversion.",
       "Manual, automatic and AI-generated reports."
     ],
@@ -174,7 +174,7 @@
     "q": "What is GEO?",
     "options": [
       "Generative Engine Optimisation: making a brand visible and cited in the answers of AI assistants like ChatGPT, Gemini or Perplexity.",
-      "Geographic Optimisation: targeting ads by the user's location.",
+      "Geographic Engine Optimisation: adapting a website's ads, language and content to the physical location of each visitor so that local searches convert better.",
       "A Google tool that measures the speed of a website.",
       "A paid advertising format inside AI chatbots."
     ],
@@ -226,7 +226,7 @@
     "q": "Which are the four families of AI use cases in marketing and web analytics?",
     "options": [
       "Productivity, personalisation, visibility, and creativity and UX.",
-      "Acquisition, activation, retention and referral.",
+      "Acquisition, activation, retention and referral, the four stages of the customer funnel where AI tools are used to automate campaigns.",
       "Descriptive, predictive, prescriptive and generative.",
       "Search, social, email and display."
     ],
@@ -239,7 +239,7 @@
     "q": "What are dark patterns?",
     "options": [
       "Design tactics that pressure or mislead users, such as fake countdowns, \"personal\" offers and inflated discounts.",
-      "Dark-mode designs that reduce eye strain.",
+      "Hidden analytics tags placed in the dark-mode version of a website that collect user data without cookies, so they are not affected by consent banners.",
       "Hidden analytics tags that collect data without cookies.",
       "Patterns in data that only AI can detect."
     ],
@@ -577,7 +577,7 @@
     "q": "What is conversational analytics?",
     "options": [
       "Asking your data questions in plain language, for example \"Why did conversions drop last Tuesday?\".",
-      "Analysing the conversations users have in a website chat.",
+      "Analysing the conversations users have with a website's chat or customer service team, to measure their satisfaction and the number of complaints received per week.",
       "Measuring how many comments a social media post gets.",
       "A report that only shows chatbot traffic."
     ],
@@ -590,7 +590,7 @@
     "q": "Why are AI systems not neutral?",
     "options": [
       "They reflect, and can amplify, the bias in the data they learn from.",
-      "They are programmed to favour their creators' products.",
+      "Because each company programs its AI to favour its own products, so the answers always depend on who built the model and who is paying for it.",
       "They randomly change their answers each time.",
       "They only use data from one country."
     ],
@@ -603,7 +603,7 @@
     "q": "What is the task success rate?",
     "options": [
       "The baseline UX metric: the percentage of users who successfully complete a given task.",
-      "The percentage of tasks the design team finishes on time.",
+      "The share of users who rate a website positively in a satisfaction survey after their visit, compared with the users who leave without answering.",
       "The number of pages a user visits per session.",
       "The share of users who give a positive review."
     ],
@@ -1799,7 +1799,7 @@
     "q": "What is a website?",
     "options": [
       "A set of one or more web pages published under a common domain name and served from a web server.",
-      "Any document that can be opened in a browser, even without a server.",
+      "Any document that can be opened in a browser, even when it is stored only on your own computer and is not published under a domain or served from a server.",
       "A single page built only with HTML.",
       "An application that must be downloaded from an app store."
     ],
@@ -1838,7 +1838,7 @@
     "q": "What does a modern website use besides HTML, CSS and JavaScript?",
     "options": [
       "Frameworks (React, Next.js), a backend server (Node.js, Python, Java, PHP) and a database (PostgreSQL, MySQL).",
-      "Nothing: modern websites still use only HTML, CSS and JavaScript.",
+      "Nothing else: HTML, CSS and JavaScript are still everything a modern website needs, because frameworks, servers and databases are only used by mobile apps.",
       "Only a CMS, which replaces all code.",
       "A mobile app that the website opens."
     ],
@@ -1877,7 +1877,7 @@
     "q": "Who are the players in the website ecosystem?",
     "options": [
       "The client, end users, external suppliers, the agency or digital partner, the community and social media, and regulators.",
-      "Only the web developer and the client.",
+      "Only the web developer and the client: everyone else, such as users, suppliers, agencies and regulators, is outside the project and does not take part in building a website.",
       "Only the hosting company and the domain registrar.",
       "Only the marketing team."
     ],
@@ -1916,7 +1916,7 @@
     "q": "What is usability?",
     "options": [
       "How easy a product is to use; a good structure reduces frustration and increases conversions.",
-      "How fast a website loads.",
+      "The speed at which a website loads on mobile devices, measured in seconds, which decides how many users stay on the page and how well it ranks.",
       "How many users visit a website.",
       "How well a website ranks on Google."
     ],
@@ -1929,7 +1929,7 @@
     "q": "What are wireframes?",
     "options": [
       "Sketches of the basic structure of each page before the visual design: a low-fidelity design.",
-      "The final, fully designed version of each page.",
+      "The final, fully designed version of each page, with colours, fonts and images, that developers turn into code without any further changes.",
       "The XML file that lists all the pages of a website.",
       "The code that connects a site to its database."
     ],
@@ -1968,7 +1968,7 @@
     "q": "What is a CMS?",
     "options": [
       "A Content Management System, like WordPress or Drupal, that builds sites from templates and plugins.",
-      "A coding language used to build websites.",
+      "A coding language, like HTML or JavaScript, that developers use to build the structure and behaviour of a website by hand.",
       "A tool that measures website traffic.",
       "A type of web hosting."
     ],
@@ -1994,7 +1994,7 @@
     "q": "What are the steps to publish a website?",
     "options": [
       "Domain, hosting, deploy and measurement.",
-      "Design, print, distribute and sell.",
+      "Design the pages, print the content, distribute it to the right audience and then sell the website's products online.",
       "Hosting, advertising, SEO and social media.",
       "Only buying a domain: the website then publishes itself."
     ],
@@ -2007,7 +2007,7 @@
     "q": "What is a domain?",
     "options": [
       "The web address users type to reach a site; you buy the right to use it for a period, usually a year, through a registrar.",
-      "The server where the website files are stored.",
+      "The server where all the website's files are stored, which you own permanently once you have paid for it and never need to renew.",
       "A permanent property that you own forever once bought.",
       "The code that makes a website responsive."
     ],
@@ -2020,7 +2020,7 @@
     "q": "What is hosting?",
     "options": [
       "The service that stores the website's files and makes them available on the internet.",
-      "The web address of the website.",
+      "The web address that users type to reach a site, which you buy from a registrar for a period of time, usually one year.",
       "The process of putting a new version online.",
       "A tool that tracks website visits."
     ],
@@ -2033,7 +2033,7 @@
     "q": "What is a deploy?",
     "options": [
       "The process of publishing the website so it is available online; every update to content or code is a new deploy.",
-      "Buying a domain name.",
+      "Buying a domain from a registrar and connecting it to the company's email, so that the website can be found by users and search engines.",
       "Designing the wireframes of a website.",
       "Creating backups of the website."
     ],
@@ -2085,7 +2085,7 @@
     "q": "Why do we analyse data?",
     "options": [
       "To make the best possible decision and to measure how the chosen solution improves the issue.",
-      "To guarantee that every decision has a good outcome.",
+      "To guarantee that every decision leads to a good outcome, since data removes all uncertainty and replaces the need for business experience.",
       "To collect as much data as possible, even if it is not used.",
       "To replace experience and business knowledge."
     ],
@@ -2111,7 +2111,7 @@
     "q": "What is the main obstacle in analytics?",
     "options": [
       "Processing raw data into meaningful insights, not the availability of data.",
-      "Not having enough data available.",
+      "Not having enough data available, because most websites cannot collect information about their users without expensive paid tools.",
       "The cost of analytics tools.",
       "Users refusing to visit websites."
     ],
@@ -2150,7 +2150,7 @@
     "q": "What is an analytics maturity model?",
     "options": [
       "A model of how advanced a company's analytics is, depending on its needs, available data and defined processes.",
-      "A ranking of the age of a company's analytics tools.",
+      "A ranking of how old a company's analytics tools are, used to decide when they should be replaced by newer and more expensive software.",
       "The number of analysts on a team.",
       "A Google certification for analysts."
     ],
@@ -2176,7 +2176,7 @@
     "q": "How should goals be defined in an analytics plan?",
     "options": [
       "Following the SMART rule, breaking business goals into website goals and measurable micro-goals.",
-      "As broadly as possible, so any result counts as success.",
+      "As broadly as possible, for example \"grow the business\", so that any positive result can be counted as a success in the monthly report.",
       "Only as revenue targets.",
       "Goals are not needed if the tools are installed."
     ],
@@ -2189,7 +2189,7 @@
     "q": "What is a KPI?",
     "options": [
       "A Key Performance Indicator: a metric that tells us whether the website's objectives are being met.",
-      "Any number shown in Google Analytics.",
+      "Any number that appears in Google Analytics reports, such as sessions, users or page views, regardless of whether it is linked to a business objective.",
       "A business goal written as a sentence.",
       "A tool used to collect data."
     ],
@@ -2241,7 +2241,7 @@
     "q": "How do you measure AI visibility (GEO)?",
     "options": [
       "Through mentions, citations, traffic from the AI Assistant channel in GA4 and share of voice versus competitors.",
-      "Only with the number of Google searches for the brand.",
+      "Only with the number of Google searches for the brand name, because AI assistants do not share any data about which brands they mention or recommend.",
       "Only through paid ads inside AI tools.",
       "It cannot be measured."
     ],
@@ -2254,7 +2254,7 @@
     "q": "What is Google Analytics 4 (GA4)?",
     "options": [
       "A free data collection and analytics tool that measures user behaviour on websites and apps through customisable reports, based on events.",
-      "A tool to design websites.",
+      "A paid tool for large companies only, used to design websites and measure social media followers.",
       "A paid tool only for large companies.",
       "A tool that only measures social media."
     ],
@@ -2267,7 +2267,7 @@
     "q": "What is an event in GA4?",
     "options": [
       "A unique action that occurs at a specific time and is associated with a user, such as a page view or add to cart.",
-      "A marketing campaign scheduled in the calendar.",
+      "A marketing campaign or promotion scheduled in the calendar, such as a sale or product launch, that GA4 tracks from start to finish.",
       "A group of users with similar behaviour.",
       "A report that GA4 sends by email."
     ],
@@ -2280,7 +2280,7 @@
     "q": "What is a parameter in GA4?",
     "options": [
       "An attribute that gives extra information about an event, e.g. search_term for the view_search_results event.",
-      "A filter that removes data from reports.",
+      "A filter that removes unwanted data, such as bots or internal traffic, from every GA4 report before it is shown to the analyst.",
       "A type of event created automatically.",
       "The number of times an event happens."
     ],
@@ -2319,7 +2319,7 @@
     "q": "What are cookies?",
     "options": [
       "Pieces of text that identify unique browsers, not unique users, stored once the user accepts them.",
-      "Files that store the website's design.",
+      "Small programs installed on a website's server that protect it from attacks and store a copy of each user's personal identity and account details.",
       "Programs that protect a website from attacks.",
       "Records of each user's personal identity."
     ],
@@ -2332,7 +2332,7 @@
     "q": "What is Google Tag Manager?",
     "options": [
       "A tag management tool that lets marketers configure measurement without going through IT.",
-      "A tool that replaces Google Analytics.",
+      "A website builder from Google that replaces Google Analytics, letting you design pages, publish them and measure their traffic in one place.",
       "A website builder from Google.",
       "An AI assistant inside GA4."
     ],
@@ -2345,7 +2345,7 @@
     "q": "Why does every metric in GA4 need context?",
     "options": [
       "A number alone means little: comparisons and date ranges show whether it is good or bad.",
-      "Because GA4 cannot display numbers without a comparison.",
+      "Because GA4 cannot display any number on its own: every chart must be compared with another date range before it can load.",
       "Because comparisons make the data exact.",
       "It doesn't: metrics are meaningful on their own."
     ],
@@ -2384,7 +2384,7 @@
     "q": "What is Analytics Advisor?",
     "options": [
       "A Gemini-powered assistant inside GA4 that answers questions in natural language, spots anomalies and summarises performance.",
-      "A paid consultancy service from Google.",
+      "A paid consultancy service in which Google's analytics experts review your GA4 property and send you a monthly report with recommendations.",
       "A report listing all GA4 events.",
       "A GTM tag that fixes tracking errors."
     ],
@@ -2397,7 +2397,7 @@
     "q": "What are GA4 insights and alerts?",
     "options": [
       "GA4 spots unusual changes automatically, and custom alerts email you when a condition you set is met.",
-      "Notifications that GA4 sends to your website visitors.",
+      "Pop-up notifications that GA4 shows to your website visitors to warn them about cookies, data collection and changes to the privacy policy.",
       "Ads that GA4 shows to users who leave.",
       "Warnings that block suspicious traffic."
     ],

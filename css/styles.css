@@ -628,6 +628,32 @@ legend { font: 600 11px/1 var(--display); font-stretch: 115%; letter-spacing: .2
 .notfound a { color: var(--accent); }
 
 /* ---------- Responsive ---------- */
+/* Grades */
+.gr-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 28px; }
+.gr-stat { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel); display: flex; flex-direction: column; gap: 6px; }
+.gr-stat-v { font: 700 30px/1 var(--display); font-stretch: 112%; color: var(--text); }
+.gr-stat-l { font: 600 10.5px/1.3 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.gr-course .sec-head h2 { display: flex; align-items: center; gap: 10px; }
+.gr-avg { font-size: 14px; color: var(--muted); }
+.gr-avg b { color: var(--text); font-size: 16px; }
+.gr-list { list-style: none; margin: 0 0 26px; padding: 0; }
+.gr-row { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.gr-title em { display: block; font-style: normal; font-size: 13px; color: var(--muted); margin-top: 2px; }
+.gr-date { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.gr-score { min-width: 74px; text-align: right; white-space: nowrap; }
+.gr-score b { font: 700 20px/1 var(--display); color: var(--c, var(--accent)); }
+.gr-score i { font-style: normal; font-size: 13px; color: var(--muted); margin-left: 3px; }
+.gr-state { min-width: 74px; text-align: right; font: 600 10.5px/1.3 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.gr-state.waiting { color: var(--accent); }
+.gr-row.upcoming .gr-title { color: var(--text-2); }
+@media (max-width: 640px) {
+  .gr-row { grid-template-columns: 1fr auto; gap: 6px 12px; }
+  .gr-row .tag { grid-column: 1; justify-self: start; }
+  .gr-title { grid-column: 1; }
+  .gr-date { grid-column: 1; }
+  .gr-score, .gr-state { grid-column: 2; grid-row: 1 / span 3; }
+}
+
 @media (max-width: 1240px) {
   .cal-layout { grid-template-columns: 1fr; }
   .day-panel, .cal-side { position: static; }
