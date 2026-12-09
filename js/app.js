@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const SV = window.SV;
-  SV.VERSION = '1.3.0';
+  SV.VERSION = '1.3.1';
 
   const TITLES = { home: 'Home', calendar: 'Calendar', library: 'Research library', tools: 'Study tools', grades: 'Grades', settings: 'Settings', search: 'Search' };
 

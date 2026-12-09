@@ -1763,6 +1763,12 @@
       "grade": 9,
       "max": 10,
       "notes": ""
+    },
+    {
+      "deadline": "d07",
+      "grade": 9.5,
+      "max": 10,
+      "notes": ""
     }
   ]
 }
