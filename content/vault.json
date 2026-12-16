@@ -961,7 +961,7 @@
     },
     {
       "id": "d08",
-      "date": "2026-12-21",
+      "date": "2027-01-18",
       "time": "19:00",
       "course": "ai-digital-marketing",
       "type": "RD6",
@@ -970,12 +970,12 @@
     },
     {
       "id": "d09",
-      "date": "2027-01-18",
+      "date": "2026-12-21",
       "time": "19:00",
       "course": "web-analytics",
       "type": "RD7",
       "title": "Digital Advertising (section 10)",
-      "notes": ""
+      "notes": "Due before RD6 despite the numbering"
     },
     {
       "id": "d10",
